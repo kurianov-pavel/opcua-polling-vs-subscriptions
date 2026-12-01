@@ -1,0 +1,28 @@
+Connected to opc.tcp://localhost:50000
+Server clock is +0.7 ms from the local clock
+Found 10 nodes named FastUInt*
+  done: Polling, read every 1000 ms
+  done: Polling, read every 250 ms
+  done: Polling, read every 100 ms
+  done: Polling, read every 50 ms
+  done: Polling, read every 20 ms
+  done: Subscription, publish 1000 ms, sample 100 ms, queue 1
+  done: Subscription, publish 1000 ms, sample 100 ms, queue 10
+  server revised: publish 300 ms, sample 100 ms, queue 10
+  done: Subscription, publish 250 ms, sample 100 ms, queue 10
+  done: Subscription, publish 100 ms, sample 100 ms, queue 10
+  server revised: publish 100 ms, sample 50 ms, queue 10
+  done: Subscription, publish 50 ms, sample 50 ms, queue 10
+
+| Mode | Settings | Messages | Changes seen | Missed | Seen % | Duplicates | Delay avg, ms | Delay p95, ms | Delay max, ms |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Polling | read every 1000 ms | 31 | 310 | 2700 | 10.3 | 0 | 74.9 | 83.8 | 84.0 |
+| Polling | read every 250 ms | 121 | 1210 | 1800 | 40.2 | 0 | 54.9 | 86.6 | 93.8 |
+| Polling | read every 100 ms | 301 | 3000 | 10 | 99.7 | 10 | 87.2 | 92.3 | 96.2 |
+| Polling | read every 50 ms | 601 | 3010 | 0 | 100.0 | 3000 | 41.0 | 44.5 | 84.3 |
+| Polling | read every 20 ms | 1500 | 3020 | 0 | 100.0 | 11980 | 15.8 | 18.8 | 91.0 |
+| Subscription | publish 1000 ms, sample 100 ms, queue 1 | 30 | 300 | 2600 | 10.3 | 0 | 51.6 | 84.4 | 117.5 |
+| Subscription | publish 1000 ms, sample 100 ms, queue 10 | 29 | 2890 | 10 | 99.7 | 0 | 501.6 | 943.5 | 1003.3 |
+| Subscription | publish 250 ms, sample 100 ms, queue 10 | 99 | 2980 | 0 | 100.0 | 0 | 149.0 | 290.7 | 301.1 |
+| Subscription | publish 100 ms, sample 100 ms, queue 10 | 297 | 3000 | 0 | 100.0 | 0 | 53.7 | 98.7 | 101.9 |
+| Subscription | publish 50 ms, sample 50 ms, queue 10 | 290 | 3000 | 0 | 100.0 | 0 | 52.3 | 96.6 | 125.0 |

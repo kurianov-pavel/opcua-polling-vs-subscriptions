@@ -1,0 +1,28 @@
+Connected to opc.tcp://localhost:50000
+Server clock is -0.9 ms from the local clock
+Found 10 nodes named FastUInt*
+  done: Polling, read every 1000 ms
+  done: Polling, read every 250 ms
+  done: Polling, read every 100 ms
+  done: Polling, read every 50 ms
+  done: Polling, read every 20 ms
+  done: Subscription, publish 1000 ms, sample 100 ms, queue 1
+  done: Subscription, publish 1000 ms, sample 100 ms, queue 10
+  done: Subscription, publish 1000 ms, sample 100 ms, queue 20
+  done: Subscription, publish 300 ms, sample 100 ms, queue 10 (asked: publish 250 ms, sample 100 ms, queue 10)
+  done: Subscription, publish 100 ms, sample 100 ms, queue 10
+  done: Subscription, publish 100 ms, sample 50 ms, queue 10 (asked: publish 50 ms, sample 50 ms, queue 10)
+
+| Mode | Settings | Messages | Changes seen | Missed | Seen % | Duplicates | Delay avg, ms | Delay p95, ms | Delay max, ms |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Polling | read every 1000 ms | 31 | 310 | 2700 | 10.3 | 0 | 12.2 | 18.2 | 18.6 |
+| Polling | read every 250 ms | 121 | 1210 | 1800 | 40.2 | 0 | 40.4 | 72.7 | 76.9 |
+| Polling | read every 100 ms | 301 | 3010 | 0 | 100.0 | 0 | 22.3 | 27.2 | 28.9 |
+| Polling | read every 50 ms | 601 | 3010 | 0 | 100.0 | 3000 | 26.1 | 29.7 | 63.7 |
+| Polling | read every 20 ms | 1501 | 3010 | 0 | 100.0 | 12000 | 7.6 | 18.3 | 29.5 |
+| Subscription | publish 1000 ms, sample 100 ms, queue 1 | 29 | 290 | 2530 | 10.3 | 0 | 60.7 | 102.5 | 104.4 |
+| Subscription | publish 1000 ms, sample 100 ms, queue 10 | 29 | 2900 | 10 | 99.7 | 0 | 503.3 | 952.2 | 996.0 |
+| Subscription | publish 1000 ms, sample 100 ms, queue 20 | 30 | 3000 | 0 | 100.0 | 0 | 496.6 | 944.9 | 1003.5 |
+| Subscription | publish 300 ms, sample 100 ms, queue 10 (asked: publish 250 ms, sample 100 ms, queue 10) | 100 | 3010 | 0 | 100.0 | 0 | 142.5 | 289.4 | 390.5 |
+| Subscription | publish 100 ms, sample 100 ms, queue 10 | 290 | 3000 | 0 | 100.0 | 0 | 50.1 | 95.3 | 156.2 |
+| Subscription | publish 100 ms, sample 50 ms, queue 10 (asked: publish 50 ms, sample 50 ms, queue 10) | 293 | 3010 | 0 | 100.0 | 0 | 56.5 | 94.5 | 140.6 |
